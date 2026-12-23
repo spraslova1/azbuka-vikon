@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Азбука Вікон</title>
+<meta name="theme-color" content="#2b2e38">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=12">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/home"><img src="https://azbukaokon.dp.ua/wp-content/uploads/2023/04/logo_azbuka_vikon-1.png" alt="Азбука Вікон, авторизований партнер REHAU"></a>
+  <nav id="nav">
+    <a href="#/home" data-t="navHome"></a><a href="#/prices" data-t="navPrice"></a><a href="#/products" data-t="navProducts"></a>
+    <a href="#/works" data-t="navWorks"></a><a href="#/about" data-t="navAbout"></a><a href="#/contacts" data-t="navContacts"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Мова / Язык / Language">
+    <button data-lang="uk">UA</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+  </div>
+  <a class="phone" href="tel:+380675554333">(067) 555-43-33</a>
+  <button id="burger" type="button" aria-controls="nav" aria-expanded="false" data-aria="menu"><span></span></button>
+</header>
+
+<main>
+
+<!-- Головна -->
+<div class="page" data-page="home">
+  <section class="hero">
+    <img class="scene" src="https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_0150.jpg" data-alt="heroAlt">
+    <div class="win" aria-hidden="true"><div class="sash l"></div><div class="sash r"></div></div>
+    <button class="toggle" type="button" aria-pressed="false" data-aria="winHint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM12 3v18M9.5 12v2M14.5 12v2"/></svg></button>
+    <div class="mid">
+      <h1 data-t="heroTitle" tabindex="-1"></h1>
+      <p data-t="heroText"></p>
+      <div class="actions">
+        <a class="btn" href="#/contacts" data-t="ctaMeasure"></a>
+        <a class="btn ghost" href="#/prices" data-t="ctaPrice"></a>
+      </div>
+    </div>
+  </section>
+  <div class="sill"></div>
+  <dl class="facts">
+    <div><dt data-t="f1v"></dt><dd data-t="f1"></dd></div>
+    <div><dt data-t="f2v"></dt><dd data-t="f2"></dd></div>
+    <div><dt data-t="f3v"></dt><dd data-t="f3"></dd></div>
+    <div><dt data-t="f4v"></dt><dd data-t="f4"></dd></div>
+  </dl>
+
+  <section class="quick">
+    <div class="quick-box">
+      <div>
+        <h2 data-t="priceTitle"></h2>
+        <p data-t="priceText"></p>
+        <div id="qtypes" class="chips"></div>
+        <div class="quick-price" aria-live="polite"><span data-t="from"></span><strong id="qsum"></strong></div>
+        <a class="btn" href="#/prices" data-t="more"></a>
+      </div>
+      <figure><img id="qimg" alt=""></figure>
+    </div>
+  </section>
+
+  <section class="explore">
+    <h2 data-t="tilesTitle"></h2>
+    <div class="tiles">
+      <a class="tile wide" href="#/works"><img src="https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_1691-1.jpg" alt="" loading="lazy"><span><b data-t="navWorks"></b><i data-t="tileWorks"></i></span></a>
+      <a class="tile " href="#/products"><img src="https://azbukaokon.dp.ua/wp-content/uploads/2021/03/unnamed.jpg" alt="" loading="lazy"><span><b data-t="navProducts"></b><i data-t="tileProducts"></i></span></a>
+      <a class="tile " href="#/about"><img src="https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_2186.jpg" alt="" loading="lazy"><span><b data-t="navAbout"></b><i data-t="tileAbout"></i></span></a>
+    </div>
+  </section>
+
+  <section class="path">
+    <h2 data-t="howTitle"></h2>
+    <ol class="steps"><li><b data-t="h1"></b><span data-t="h1d"></span></li><li><b data-t="h2"></b><span data-t="h2d"></span></li><li><b data-t="h3"></b><span data-t="h3d"></span></li><li><b data-t="h4"></b><span data-t="h4d"></span></li><li><b data-t="h5"></b><span data-t="h5d"></span></li></ol>
+  </section>
+
+  <section class="cta">
+    <div style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_5380.jpg')">
+      <h2 data-t="ctaTitle"></h2>
+      <p data-t="ctaText"></p>
+      <a class="btn" href="#/contacts" data-t="ctaMeasure"></a>
+      <a class="cta-phone" href="tel:+380675554333">(067) 555-43-33</a>
+    </div>
+  </section>
+</div>
+
+<!-- Ціни -->
+<div class="page" data-page="prices" hidden>
+  <div class="head" style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_2186.jpg')"><h1 data-t="priceTitle" tabindex="-1"></h1><p data-t="priceText"></p></div>
+  <section>
+    <div class="calc">
+      <div>
+        <h2 data-t="stepType"></h2><div id="types" class="drawings"></div>
+        <h2 data-t="stepPack"></h2><div id="packs" class="chips"></div>
+      </div>
+      <aside class="quote" aria-live="polite">
+        <span data-t="from"></span>
+        <strong id="sum"></strong>
+        <dl id="spec"></dl>
+        <button type="button" class="btn" id="order" data-t="order"></button>
+        <small data-t="priceNote"></small>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<!-- Продукція -->
+<div class="page" data-page="products" hidden>
+  <div class="head" style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_5284.jpg')"><h1 data-t="prodTitle" tabindex="-1"></h1><p data-t="prodText"></p></div>
+  <section>
+    <ul class="products">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4zM12 3v18M4 10h8"/></svg><h2 data-t="pr1"></h2><p data-t="pr1d"></p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM14 12h1"/></svg><h2 data-t="pr2"></h2><p data-t="pr2d"></p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v10H3zM9 4v10M15 4v10M3 14v6h18v-6"/></svg><h2 data-t="pr3"></h2><p data-t="pr3d"></p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM12 4v16M6 12h4M8 10l-2 2 2 2"/></svg><h2 data-t="pr4"></h2><p data-t="pr4d"></p></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8v8H8z"/></svg><h2 data-t="pr5"></h2><p data-t="pr5d"></p></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v14H5zM3 20h18M12 3v14"/></svg><h2 data-t="pr6"></h2><p data-t="pr6d"></p></li>
+    </ul>
+  </section>
+  <section class="tint">
+    <h2 data-t="profTitle"></h2>
+    <p class="lead" data-t="profText"></p>
+    <div class="profile">
+      <div>
+        <div id="profiles" class="chips"></div>
+        <dl class="specs"><div><dt data-t="depth"></dt><dd id="depth"></dd></div><div><dt data-t="chambers"></dt><dd id="chambers"></dd></div></dl>
+      </div>
+      <figure><div id="section"></div><figcaption data-t="scheme"></figcaption></figure>
+    </div>
+  </section>
+</div>
+
+<!-- Роботи -->
+<div class="page" data-page="works" hidden>
+  <div class="head" style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_1691-1.jpg')"><h1 data-t="worksTitle" tabindex="-1"></h1><p data-t="worksText"></p></div>
+  <section>
+    <div class="chips" id="filters"><button type="button" data-f="all" data-t="all"></button><button type="button" data-f="home" data-t="home"></button><button type="button" data-f="glass" data-t="glass"></button></div>
+    <div id="gallery" class="gallery"></div>
+  </section>
+  <dialog id="zoom">
+    <img alt="">
+    <button type="button" class="prev" data-aria="prev">‹</button>
+    <button type="button" class="next" data-aria="next">›</button>
+    <button type="button" class="close" data-aria="close">✕</button>
+  </dialog>
+</div>
+
+<!-- Виробництво -->
+<div class="page" data-page="about" hidden>
+  <div class="head" style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_5380.jpg')"><h1 data-t="aboutTitle" tabindex="-1"></h1><p data-t="aboutText"></p></div>
+  <section>
+    <h2 data-t="howTitle"></h2>
+    <ol class="steps">
+      <li><b data-t="h1"></b><span data-t="h1d"></span></li><li><b data-t="h2"></b><span data-t="h2d"></span></li>
+      <li><b data-t="h3"></b><span data-t="h3d"></span></li><li><b data-t="h4"></b><span data-t="h4d"></span></li>
+      <li><b data-t="h5"></b><span data-t="h5d"></span></li>
+    </ol>
+  </section>
+  <section class="tint two">
+    <div>
+      <h2 data-t="faqTitle"></h2>
+      <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+      <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+      <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+    </div>
+    <div>
+      <h2 data-t="warTitle"></h2><p data-t="warText"></p>
+      <h2 class="gap" data-t="payTitle"></h2><p data-t="payText"></p>
+    </div>
+  </section>
+</div>
+
+<!-- Контакти -->
+<div class="page" data-page="contacts" hidden>
+  <div class="head" style="--photo:url('https://azbukaokon.dp.ua/wp-content/uploads/2021/03/unnamed.jpg')"><h1 data-t="contTitle" tabindex="-1"></h1><p data-t="contText"></p></div>
+  <section class="contacts">
+    <div>
+      <address>
+        <h2 data-t="shop"></h2>
+        <span data-t="addr"></span>
+        <a href="https://www.google.com/maps/search/?api=1&query=%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%2C+%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82+%D0%9E%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0+%D0%9F%D0%BE%D0%BB%D1%8F+17" target="_blank" rel="noopener" data-t="map"></a>
+      </address>
+      <address>
+        <h2 data-t="phones"></h2>
+        <a class="big" href="tel:+380675554333">(067) 555-43-33</a><a class="big" href="tel:+380955554333">(095) 555-43-33</a>
+        <a href="mailto:azbukaokon134@gmail.com">azbukaokon134@gmail.com</a>
+      </address>
+      <address>
+        <h2 data-t="social"></h2>
+        <a href="https://www.instagram.com/azbukaokon_ua/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/azbukaokon.ua/" target="_blank" rel="noopener">Facebook</a>
+      </address>
+    </div>
+    <form id="measure">
+      <h2 data-t="formTitle"></h2>
+      <p id="chosen" hidden></p>
+      <label><span data-t="fName"></span><input name="name" autocomplete="name" required></label>
+      <label><span data-t="fPhone"></span><input name="phone" type="tel" autocomplete="tel" required></label>
+      <button class="btn" data-t="fSend"></button>
+      <p id="sent" role="status" hidden data-t="formDemo"></p>
+    </form>
+  </section>
+</div>
+
+</main>
+<footer>© 2009–2026 <span data-t="brand"></span></footer>
+<a class="callbar" href="tel:+380675554333"><span data-t="call"></span> (067) 555-43-33</a>
+
+<script src="data.js?v=12"></script>
+<script src="i18n.js?v=12"></script>
+<script src="app.js?v=12"></script>
+</body>
+</html>
