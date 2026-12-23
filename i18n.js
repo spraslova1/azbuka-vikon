@@ -101,7 +101,8 @@ const I18N = {
     "payText": "Умови оплати уточнюйте в менеджера.",
     "shop": "Салон у Дніпрі",
     "addr": "проспект Олександра Поля, 17",
-    "social": "Ми в соцмережах"
+    "social": "Ми в соцмережах",
+    "winHint": "Натисніть на вікно, щоб відкрити або закрити"
   },
   "ru": {
     "title": "Азбука Вікон: окна и балконы REHAU в Днепре",
@@ -205,7 +206,8 @@ const I18N = {
     "payText": "Условия оплаты уточняйте у менеджера.",
     "shop": "Салон в Днепре",
     "addr": "проспект Александра Поля, 17",
-    "social": "Мы в соцсетях"
+    "social": "Мы в соцсетях",
+    "winHint": "Нажмите на окно, чтобы открыть или закрыть"
   },
   "en": {
     "title": "Azbuka Vikon: REHAU windows and balconies in Dnipro",
@@ -309,6 +311,7 @@ const I18N = {
     "payText": "Ask a manager about the payment terms.",
     "shop": "Showroom in Dnipro",
     "addr": "17 Oleksandra Polia Ave",
-    "social": "Follow us"
+    "social": "Follow us",
+    "winHint": "Tap the window to open or close it"
   }
 };

@@ -62,6 +62,7 @@ function setLang(lang) {
   $('#profiles').innerHTML =
     `<tr><th>REHAU</th><th>${t('depth')}</th><th>${t('chambers')}</th></tr>` +
     PROFILES.map(([n, d, c]) => `<tr><td>${n}</td><td><i style="width:${d}px"></i>${d} ${t('mm')}</td><td>${c}</td></tr>`).join('');
+  $('.window').setAttribute('aria-label', t('winHint'));
   renderCalc();
   renderGallery();
 }
@@ -70,6 +71,15 @@ $$('.lang button').forEach(b => { b.onclick = () => setLang(b.dataset.lang); });
 $$('#filters button').forEach(b => { b.onclick = () => { state.filter = b.dataset.f; renderGallery(); }; });
 $('#measure').onsubmit = e => { e.preventDefault(); $('#sent').hidden = false; };
 $('#zoom').onclick = e => { if (e.target === $('#zoom')) $('#zoom').close(); };
+
+// окно: при загрузке один раз открывается само, дальше по нажатию
+const win = $('.window');
+const openWindow = open => { win.classList.toggle('open', open); win.setAttribute('aria-pressed', open); };
+const demo = matchMedia('(prefers-reduced-motion: reduce)').matches ? [] :
+  [setTimeout(openWindow, 800, true), setTimeout(openWindow, 3200, false)];
+const toggleWindow = () => { demo.forEach(clearTimeout); openWindow(!win.classList.contains('open')); };
+win.onclick = toggleWindow;
+win.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleWindow(); } };
 
 let saved;
 try { saved = localStorage.getItem('lang'); } catch {}
