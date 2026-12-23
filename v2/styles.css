@@ -297,3 +297,9 @@ details { border: 0; background: #fff; border-radius: 16px; padding: 18px 22px; 
   .cta-phone { display: block; margin: 18px 0 0; }
   .head { padding-top: 140px; padding-bottom: 40px; }
 }
+/* планшет і телефон: стулка не заходить на текст */
+@media (max-width: 800px) {
+  .win { perspective: 4500px; }
+  .open .l { transform: rotateY(92deg); }
+  .open .r { transform: rotateY(-92deg); }
+}
