@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Азбука Вікон</title>
+<meta name="theme-color" content="#32343f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p class="draft" data-t="draft"></p>
+<header class="top">
+  <a class="logo" href="#"><img src="https://azbukaokon.dp.ua/wp-content/uploads/2023/04/logo_azbuka_vikon-1.png" alt="Азбука Вікон, авторизований партнер REHAU"></a>
+  <nav>
+    <a href="#price" data-t="navPrice"></a><a href="#products" data-t="navProducts"></a>
+    <a href="#works" data-t="navWorks"></a><a href="#about" data-t="navAbout"></a><a href="#contacts" data-t="navContacts"></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Мова / Язык / Language">
+    <button data-lang="uk">UA</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+  </div>
+  <a class="phone" href="tel:+380675554333">(067) 555-43-33</a>
+</header>
+
+<main>
+<section class="hero">
+  <div>
+    <h1 data-t="heroTitle"></h1>
+    <p data-t="heroText"></p>
+    <div class="actions">
+      <a class="btn" href="#measure" data-t="ctaMeasure"></a>
+      <a class="btn ghost" href="#price" data-t="ctaPrice"></a>
+    </div>
+  </div>
+  <figure class="window">
+    <img src="https://azbukaokon.dp.ua/wp-content/uploads/2021/03/IMG_0150.jpg" data-alt="heroAlt">
+    <span class="pane"></span><span class="pane"></span><span class="pane sash"></span>
+  </figure>
+</section>
+
+<dl class="facts">
+  <div><dt data-t="f1v"></dt><dd data-t="f1"></dd></div>
+  <div><dt data-t="f2v"></dt><dd data-t="f2"></dd></div>
+  <div><dt data-t="f3v"></dt><dd data-t="f3"></dd></div>
+  <div><dt data-t="f4v"></dt><dd data-t="f4"></dd></div>
+</dl>
+
+<section id="price" class="band">
+  <h2 data-t="priceTitle"></h2>
+  <p class="lead" data-t="priceText"></p>
+  <div class="calc">
+    <div>
+      <h3 data-t="stepType"></h3><div id="types" class="drawings"></div>
+      <h3 data-t="stepPack"></h3><div id="packs" class="chips"></div>
+    </div>
+    <aside class="quote" aria-live="polite">
+      <span data-t="from"></span>
+      <strong id="sum"></strong>
+      <dl id="spec"></dl>
+      <a class="btn" href="#measure" data-t="ctaMeasure"></a>
+      <small data-t="priceNote"></small>
+    </aside>
+  </div>
+</section>
+
+<section id="products">
+  <h2 data-t="prodTitle"></h2>
+  <ul class="products">
+    <li><h3 data-t="pr1"></h3><p data-t="pr1d"></p></li><li><h3 data-t="pr2"></h3><p data-t="pr2d"></p></li>
+    <li><h3 data-t="pr3"></h3><p data-t="pr3d"></p></li><li><h3 data-t="pr4"></h3><p data-t="pr4d"></p></li>
+    <li><h3 data-t="pr5"></h3><p data-t="pr5d"></p></li><li><h3 data-t="pr6"></h3><p data-t="pr6d"></p></li>
+  </ul>
+  <h2 data-t="profTitle"></h2>
+  <p class="lead" data-t="profText"></p>
+  <table id="profiles"></table>
+</section>
+
+<section id="works">
+  <h2 data-t="worksTitle"></h2>
+  <div class="chips" id="filters"><button data-f="all" data-t="all"></button><button data-f="home" data-t="home"></button><button data-f="glass" data-t="glass"></button></div>
+  <div id="gallery" class="gallery"></div>
+  <dialog id="zoom"><img alt=""><form method="dialog"><button aria-label="Close">✕</button></form></dialog>
+</section>
+
+<section id="about" class="band dark">
+  <h2 data-t="aboutTitle"></h2>
+  <p class="lead" data-t="aboutText"></p>
+  <h3 data-t="howTitle"></h3>
+  <ol class="steps">
+    <li><b data-t="h1"></b><span data-t="h1d"></span></li><li><b data-t="h2"></b><span data-t="h2d"></span></li>
+    <li><b data-t="h3"></b><span data-t="h3d"></span></li><li><b data-t="h4"></b><span data-t="h4d"></span></li>
+    <li><b data-t="h5"></b><span data-t="h5d"></span></li>
+  </ol>
+</section>
+
+<section class="two">
+  <div>
+    <h2 data-t="faqTitle"></h2>
+    <details><summary data-t="q1"></summary><p data-t="a1"></p></details>
+    <details><summary data-t="q2"></summary><p data-t="a2"></p></details>
+    <details><summary data-t="q3"></summary><p data-t="a3"></p></details>
+  </div>
+  <div>
+    <h2 data-t="warTitle"></h2><p data-t="warText"></p>
+    <h3 data-t="payTitle"></h3><p data-t="payText"></p>
+  </div>
+</section>
+
+<section id="contacts" class="band">
+  <h2 data-t="contTitle"></h2>
+  <div class="contacts">
+    <address>
+      <h3 data-t="shop"></h3><span data-t="addr"></span>
+      <a href="tel:+380675554333">(067) 555-43-33</a><a href="tel:+380955554333">(095) 555-43-33</a>
+      <a href="mailto:azbukaokon134@gmail.com">azbukaokon134@gmail.com</a>
+    </address>
+    <address>
+      <h3 data-t="social"></h3>
+      <a href="https://www.instagram.com/azbukaokon_ua/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/azbukaokon.ua/" target="_blank" rel="noopener">Facebook</a>
+    </address>
+    <form id="measure">
+      <h3 data-t="formTitle"></h3>
+      <label><span data-t="fName"></span><input name="name" autocomplete="name" required></label>
+      <label><span data-t="fPhone"></span><input name="phone" type="tel" autocomplete="tel" required></label>
+      <button class="btn" data-t="fSend"></button>
+      <p id="sent" role="status" hidden data-t="formDemo"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>© 2009–2026 <span data-t="brand"></span></footer>
+<a class="callbar" href="tel:+380675554333"><span data-t="call"></span> (067) 555-43-33</a>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
